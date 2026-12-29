@@ -1,0 +1,6 @@
+{
+  "name": "Exam Challenge — Tiếng Anh 11",
+  "description": "Đấu trường kiến thức ôn tập cuối kì 1 Tiếng Anh Lớp 11 với bộ 30 câu hỏi trắc nghiệm, chế độ thi đấu tính giờ, quyền năng trợ giúp và bảng xếp hạng.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
